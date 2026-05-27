@@ -1,0 +1,68 @@
+# To get started with Dependabot version updates, you'll need to specify which
+# package ecosystems to update and where the package manifests are located.
+# Please see the documentation for all configuration options:
+# https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: America/New_York
+    open-pull-requests-limit: 5
+    versioning-strategy: increase-if-necessary
+    ignore:
+      - dependency-name: electron
+    groups:
+      react:
+        patterns:
+          - react
+          - react-dom
+          - "@types/react"
+          - "@types/react-dom"
+          - react-router-dom
+      radix-ui:
+        patterns:
+          - "@radix-ui/*"
+      tanstack:
+        patterns:
+          - "@tanstack/*"
+      electron-tooling:
+        patterns:
+          - "@electron/*"
+          - electron-builder
+          - electron-updater
+          - vite-plugin-electron
+          - vite-plugin-electron-renderer
+      linting:
+        patterns:
+          - eslint
+          - "eslint-*"
+          - "@eslint-*"
+          - "@typescript-eslint/*"
+          - "@antfu/eslint-config"
+      build-tooling:
+        patterns:
+          - vite
+          - "@vitejs/*"
+          - typescript
+          - tailwindcss
+          - "@tailwindcss/*"
+          - unocss
+          - "@unocss/*"
+      database:
+        patterns:
+          - drizzle-orm
+          - drizzle-kit
+          - better-sqlite3
+          - "@types/better-sqlite3"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:30"
+      timezone: America/New_York
