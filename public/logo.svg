@@ -1,0 +1,37 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Flow Track logo</title>
+  <desc id="desc">A flowing path with connected tracking nodes forming an abstract F shape.</desc>
+
+  <defs>
+    <linearGradient id="flowTrackGradient" x1="96" y1="416" x2="416" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="0.5" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="40" y="40" width="432" height="432" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect x="64" y="64" width="384" height="384" rx="96" fill="#0F172A" filter="url(#softShadow)"/>
+
+  <!-- Flow path -->
+  <path
+    d="M152 342C204 342 214 286 256 286H352
+       M152 256H360
+       M152 170H352"
+    stroke="url(#flowTrackGradient)"
+    stroke-width="42"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+
+  <!-- Tracking nodes -->
+  <circle cx="152" cy="170" r="30" fill="#0F172A" stroke="#E0F2FE" stroke-width="16"/>
+  <circle cx="152" cy="256" r="30" fill="#0F172A" stroke="#E0F2FE" stroke-width="16"/>
+  <circle cx="152" cy="342" r="30" fill="#0F172A" stroke="#E0F2FE" stroke-width="16"/>
+
+  <circle cx="352" cy="170" r="22" fill="#22C55E"/>
+  <circle cx="360" cy="256" r="22" fill="#06B6D4"/>
+  <circle cx="352" cy="286" r="18" fill="#38BDF8"/>
+</svg>
