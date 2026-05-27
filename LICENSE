@@ -1,0 +1,44 @@
+Business Source License 1.1
+
+Copyright (c) 2026 FlowReactor
+
+Licensed Work:
+Flow Track
+
+Licensor:
+FlowReactor
+
+Additional Use Grant:
+You may use, modify, and distribute this software for personal,
+educational, non-commercial, and internal evaluation purposes.
+
+Commercial use by organizations with more than 50 employees
+or greater than $1,000,000 USD in annual revenue requires
+a separate commercial license from the Licensor.
+
+You may not offer this software as a hosted service,
+commercial SaaS offering, or paid platform without explicit
+written permission from the Licensor.
+
+Change Date:
+2030-01-01
+
+Change License:
+Apache License, Version 2.0
+
+Terms:
+This software is licensed under the Business Source License 1.1.
+On the Change Date above, or the fourth anniversary of the first
+public release of a specific version of the Licensed Work,
+whichever comes first, the Licensed Work will automatically
+become available under the Apache License, Version 2.0.
+
+For full license text, see:
+https://mariadb.com/bsl11/
+
+Intent:
+Flow Track is source-visible and community-friendly software.
+The intent of this license is to allow individuals and small teams
+to freely use and learn from the project while preventing
+large-scale commercial exploitation without supporting
+continued development.
